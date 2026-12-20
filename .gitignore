@@ -1,0 +1,19 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys — never commit private keystores
+keystore/
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+package ru.foodmap.app.data
+
+import ru.foodmap.app.data.Category.DAIRY
+import ru.foodmap.app.data.Fodmap.*
+
+internal fun dairyProducts(): List<Product> = listOf(
+    high("Молоко коровье цельное", "milk|cow milk|молоко", DAIRY, LACTOSE, note = "Обычное молоко содержит около 5 г лактозы на 100 мл."),
+    high("Молоко коровье обезжиренное", "skim milk|low fat milk", DAIRY, LACTOSE),
+    high("Молоко козье", "goat milk", DAIRY, LACTOSE),
+    high("Молоко овечье", "sheep milk", DAIRY, LACTOSE),
+    low("Молоко безлактозное", "lactose-free milk|безлактозное молоко", DAIRY, portion = "до 250 мл"),
+    high("Кефир", "kefir", DAIRY, LACTOSE, note = "Несмотря на ферментацию, лактозы обычно много."),
+    high("Йогурт натуральный", "yogurt|yoghurt|йогурт", DAIRY, LACTOSE),
+    mod("Йогурт греческий", "greek yogurt|greek yoghurt", DAIRY, LACTOSE, portion = "до 1/4 стакана (60 г)", note = "Лактозы меньше, чем в обычном йогурте, но она есть."),
+    low("Йогурт безлактозный", "lactose-free yogurt", DAIRY, portion = "до 200 г"),
+    mod("Сметана", "sour cream|сметана", DAIRY, LACTOSE, portion = "до 2 ст. л. (40 г)"),
+    mod("Сливки", "cream|heavy cream", DAIRY, LACTOSE, portion = "до 2 ст. л. (40 мл)"),
+    low("Масло сливочное", "butter", DAIRY, portion = "до 2 ст. л. (40 г)"),
+    low("Сыр чеддер", "cheddar", DAIRY, portion = "до 40 г"),
+    low("Сыр пармезан", "parmesan", DAIRY, portion = "до 40 г"),
+    low("Сыр гауда", "gouda", DAIRY, portion = "до 40 г"),
+    low("Сыр швейцарский", "swiss cheese|emmental|эмменталь", DAIRY, portion = "до 40 г"),
+    low("Сыр моцарелла", "mozzarella", DAIRY, portion = "до 125 г"),
+    low("Сыр фета", "feta", DAIRY, portion = "до 40 г"),
+    low("Сыр бри", "brie", DAIRY, portion = "до 40 г"),
+    low("Сыр камамбер", "camembert", DAIRY, portion = "до 40 г"),
+    low("Сыр халуми", "halloumi", DAIRY, portion = "до 50 г"),
+    low("Сыр панир", "paneer", DAIRY, portion = "до 40 г"),
+    mod("Сыр рикотта", "ricotta", DAIRY, LACTOSE, portion = "до 2 ст. л. (40 г)"),
+    mod("Сыр сливочный", "cream cheese|philadelphia", DAIRY, LACTOSE, portion = "до 2 ст. л. (40 г)"),
+    mod("Творог зернистый", "cottage cheese", DAIRY, LACTOSE, portion = "до 2 ст. л. (40 г)"),
+    high("Сгущённое молоко", "condensed milk|сгущенка", DAIRY, LACTOSE),
+    high("Мороженое", "ice cream", DAIRY, LACTOSE, note = "Часто также содержит фруктозу, фруктаны и полиолы."),
+    low("Молоко миндальное", "almond milk", DAIRY, portion = "до 250 мл", note = "Выбирайте обогащённое кальцием (не менее 120 мг на 100 мл)."),
+    low("Молоко рисовое", "rice milk", DAIRY, portion = "до 200 мл"),
+    low("Молоко овсяное", "oat milk", DAIRY, FRUCTANS, portion = "до 100 мл", note = "Больше стакана может дать заметную порцию фруктанов."),
+    low("Молоко кокосовое (напиток)", "coconut milk drink|кокосовое молоко напиток", DAIRY, portion = "до 250 мл"),
+    low("Кокосовое молоко консервированное", "canned coconut milk", DAIRY, portion = "до 125 мл (1/2 стакана)"),
+    low("Кокосовые сливки", "coconut cream", DAIRY, portion = "до 1/4 стакана (60 мл)"),
+    low("Молоко соевое (из соевого белка)", "soy milk|soya milk|соевое молоко", DAIRY, portion = "до 250 мл", note = "Подходит только молоко из соевого белка (изолята). Из целых бобов — много ГОС."),
+    high("Молоко соевое (из целых бобов)", "soy milk whole beans", DAIRY, GOS, note = "Проверяйте состав: «из целых соевых бобов» — высокий FODMAP."),
+    low("Молоко конопляное", "hemp milk", DAIRY, portion = "до 250 мл"),
+    low("Молоко макадамии", "macadamia milk", DAIRY, portion = "до 250 мл"),
+    low("Молоко фундука", "hazelnut milk", DAIRY, portion = "до 250 мл")
+)
